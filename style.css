@@ -1,0 +1,22 @@
+body{
+    background-color: lightyellow;
+    text-align: center;
+}
+.post-title{
+    color: lightblue;
+}
+.intro-text{
+    color: cyan;
+}
+.blog-post{
+    background-color:bisque;
+}
+h1{
+    color: lightcoral;
+}
+a{
+    color: lightseagreen;
+}
+p{
+    color: lightsteelblue;
+}
